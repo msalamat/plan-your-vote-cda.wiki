@@ -13,7 +13,7 @@ Open Voting Tool is a open source project created by Medhat & BCIT CST Informati
 The purpose of this project is to develop a web app look like the one that City of Vancouver currently has, but can be used by anyone using CMS. The application must be used and implemented by anyone and any organization
 
 ## Feature Documents
-- [Accessibility](../doc/Issue84_Accessibility_Zibo&Ryan.md)
+- [Accessibility](./blob/develop/docs/Issue84_Accessibility_Zibo&Ryan.md)
 - [Customizability](./doc/Customizability.md)
 - [DB-ERD](./doc/DB-ERD.png)
 - [DBConfig](./doc/DBConfig.md)
