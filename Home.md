@@ -18,7 +18,7 @@ The purpose of this project is to develop a web app look like the one that City 
 - [DB-ERD](https://github.com/msalamat/plan-your-vote-cda/blob/develop/docs/DB-ERD.png)
 - [DBConfig](https://github.com/msalamat/plan-your-vote-cda/blob/develop/docs/DBConfig.md)
 - [Dockerization](https://github.com/msalamat/plan-your-vote-cda/blob/develop/docs/Dockerization.md)
-- [Elections](.https://github.com/msalamat/plan-your-vote-cda/blob/develop/docs/Dockerization.md)
+- [Elections](https://github.com/msalamat/plan-your-vote-cda/blob/develop/docs/Dockerization.md)
 - [PDF](https://github.com/msalamat/plan-your-vote-cda/blob/develop/docs/PDF.md)
 - [Adding-a-candidate](https://github.com/msalamat/plan-your-vote-cda/blob/develop/docs/adding-a-candidate.md)
 - [Map](https://github.com/msalamat/plan-your-vote-cda/blob/develop/docs/map.md)
