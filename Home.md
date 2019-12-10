@@ -16,7 +16,7 @@ The purpose of this project is to develop a web app look like the one that City 
 - [Accessibility](https://github.com/msalamat/plan-your-vote-cda/blob/develop/docs/Accessibility.md)
 - [Customizability](https://github.com/msalamat/plan-your-vote-cda/blob/develop/docs/Customizability.md)
 - [DB-ERD](https://github.com/msalamat/plan-your-vote-cda/blob/develop/docs/DB-ERD.png)
-- [DBConfig](./blob/develop/docs/DBConfig.md)
+- [DBConfig](./develop/docs/DBConfig.md)
 - [Dockerization](./doc/./doc/Dockerization.md)
 - [Elections](./doc/Dockerization.md)
 - [PDF](./doc/PDF.md)
