@@ -24,8 +24,8 @@ The purpose of this project is to develop a web app look like the one that City 
 - [Map](https://github.com/msalamat/plan-your-vote-cda/blob/develop/docs/map.md)
 - [Mapbox](https://github.com/msalamat/plan-your-vote-cda/blob/develop/docs/mapbox-init.md)
 - [Setting-up](https://github.com/msalamat/plan-your-vote-cda/blob/develop/docs/setting-up.md)
-- [swagger](https://github.com/msalamat/plan-your-vote-cda/blob/develop/docs/swagger.md)
-- [unit-test](https://github.com/msalamat/plan-your-vote-cda/blob/develop/docs/unit-test.md)
+- [Swagger](https://github.com/msalamat/plan-your-vote-cda/blob/develop/docs/swagger.md)
+- [Unit-test](https://github.com/msalamat/plan-your-vote-cda/blob/develop/docs/unit-test.md)
 ## Branch Structure
 Developers must not push their changes directly to `master`. They can push currently to `develop`, but we recommend protect `develop` so that they cannot push directly. We do not have naming conventions for branches as well, but recommend setup conventions.
 
